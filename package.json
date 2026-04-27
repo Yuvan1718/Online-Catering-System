@@ -1,0 +1,17 @@
+{
+  "name": "spice-route-catering",
+  "version": "1.0.0",
+  "description": "Full-stack catering portal — React + Node.js + PostgreSQL",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "setup:db":    "cd backend && cp .env.example .env && node src/config/setupDb.js",
+    "dev:backend":  "npm run dev --prefix backend",
+    "dev:frontend": "npm start --prefix frontend",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
